@@ -6,7 +6,7 @@ My name is Faisal , and I'm a Student focused on building real-world systems usi
 - Raspberry Pi projects (automation, security, system interaction)
 - Web-based platforms with real user workflows
 
-# 🌱 Currently Learning
+## 🌱 Currently Learning
 - Contributing to open-source projects
 - Backend development & system design
 - Building scalable and efficient systems
